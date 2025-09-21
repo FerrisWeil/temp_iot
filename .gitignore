@@ -1,0 +1,29 @@
+
+# PlatformIO
+.pio/
+.vscode/
+*.elf
+*.bin
+*.hex
+*.map
+*.pyc
+__pycache__/
+.DS_Store
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+
+# Arduino
+*.ino.cpp
+
+# OS generated
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Python virtualenv
+.venv/
+venv/
+ENV/

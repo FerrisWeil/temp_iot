@@ -1,0 +1,9 @@
+# Temperature IOT Home Project
+
+This project is for monitoring and reporting temperature in our garage fridge using an ESP32
+
+## References
+
+[ESP32 AliExpress](https://www.aliexpress.us/item/3256806000205489.html?src=google&pdp_npi=4%40dis%21USD%2110.55%213.69%21%21%21%21%21%40%2112000036219826266%21ppc%21%21%21&snps=y&snpsid=1&src=google&albch=shopping&acnt=752-015-9270&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=_oDeeeiG&gclsrc=aw.ds&albagn=888888&ds_e_adid=765876812054&ds_e_matchtype=search&ds_e_device=c&ds_e_network=g&ds_e_product_group_id=2432726605827&ds_e_product_id=en3256806000205489&ds_e_product_merchant_id=5551326180&ds_e_product_country=US&ds_e_product_language=en&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=22836103672&albag=181655310623&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gad_campaignid=22836103672&gbraid=0AAAAA_eFwRBj8lkCFL14L0dM1p1SqvU4l&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmIPutI4wOu-lTGg-dxGpEnCTSf8DBB7rP_6ApwmU4ICCf0kQ3u61awkaAoNSEALw_wcB&gatewayAdapt=glo2usa#nav-specification)
+[Super Smraza (kit)](https://www.smraza.com/products/smraza-super-starter-kit-with-breadboard-power-supply-jumper-wires-resistors-led-lcd-1602-sensors-detailed-tutorial-for-project-compatible-with-arduino-s26)
+[Temp probes](https://www.amazon.com/HiLetgo-DS18B20-Temperature-Stainless-Waterproof/dp/B00M1PM55K/ref=sr_1_3?dib=eyJ2IjoiMSJ9.KzWSJnUmSIOi8oB48bmXrurM7cMuX53Yrq7lFfpjZTLTircJEeEhGjIMDK_fR3dnpSGS99tWZZeiPunZoF7SKwRxpbO2k-_1GFC2vKPb8PZAXb0PXpkHuKiO65QcjvynMfXLoGvCJh-wgGPJjUVv2oztYuKEL6M97KUeANV2VHAiGYLqPXZnsuFPDCaJ_C_kzCw9Fc4nM-x5Gry8UIq_2V31kAX0vU9APRaXUSjBdV4.PwR2aM98efbDMBLnP4oqObJdzAcqsouC4mVm7dRl4SM&dib_tag=se&hvadid=570429314154&hvdev=c&hvexpln=0&hvlocphy=9195369&hvnetw=g&hvocijid=1172971193140704943--&hvqmt=e&hvrand=1172971193140704943&hvtargid=kwd-146217576&hydadcr=8777_13524902&keywords=ds18b20&mcid=3de1a23c1e343d069c56c665d6e4f8e9&qid=1758476191&sr=8-3&th=1)
